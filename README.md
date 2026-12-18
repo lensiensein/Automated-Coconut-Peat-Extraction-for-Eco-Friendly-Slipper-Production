@@ -5,9 +5,13 @@ This GitHub page is solely for project code management.
 
 **A College Thesis by**
 _Jayvee M. Gumban_
+
 _Zaira Mhel R. Lopez_
+
 _John Karl Eisen Miranda_
+
 _Kyle Joey P. Villanueva_
+
 
 **Required files to run MainCode.py**
  - MainCode.py — the main application.
