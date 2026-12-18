@@ -4,6 +4,7 @@ Automated coconut peat processing machine for eco-friendly slipper production, f
 This GitHub page is solely for project code management.
 
 **A College Thesis by**
+
 _Jayvee M. Gumban_
 
 _Zaira Mhel R. Lopez_
